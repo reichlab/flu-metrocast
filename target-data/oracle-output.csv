@@ -2538,7 +2538,7 @@
 2026-11-07,"summit","Flu ED visits pct",1.32
 2026-11-07,"tooele","Flu ED visits pct",1.44
 2026-11-07,"tri-county","Flu ED visits pct",1.35
-2026-11-07,"utah-county","Flu ED visits pct",1.78
+2026-11-07,"utah-county","Flu ED visits pct",1.77
 2026-11-07,"wasatch","Flu ED visits pct",0
 2026-11-07,"weber-morgan","Flu ED visits pct",2.03
 2026-11-07,"utah","Flu ED visits pct",1.86
@@ -2751,12 +2751,12 @@
 2026-11-14,"southeast","Flu ED visits pct",0.28
 2026-11-14,"southwest","Flu ED visits pct",2.8
 2026-11-14,"summit","Flu ED visits pct",1.8
-2026-11-14,"tooele","Flu ED visits pct",1.69
+2026-11-14,"tooele","Flu ED visits pct",1.63
 2026-11-14,"tri-county","Flu ED visits pct",1.82
 2026-11-14,"utah-county","Flu ED visits pct",1.94
-2026-11-14,"wasatch","Flu ED visits pct",1.48
-2026-11-14,"weber-morgan","Flu ED visits pct",2.17
-2026-11-14,"utah","Flu ED visits pct",2.46
+2026-11-14,"wasatch","Flu ED visits pct",1.47
+2026-11-14,"weber-morgan","Flu ED visits pct",2.16
+2026-11-14,"utah","Flu ED visits pct",2.45
 2026-11-14,"bay-area","Flu hosp admits",464
 2026-11-14,"california","Flu hosp admits",1856
 2026-11-14,"central-california","Flu hosp admits",217
@@ -2764,20 +2764,20 @@
 2026-11-14,"los-angeles","Flu hosp admits",448
 2026-11-14,"rural-north","Flu hosp admits",28
 2026-11-14,"southern-california","Flu hosp admits",519
-2026-11-21,"bear-river","Flu ED visits pct",2.03
-2026-11-21,"central","Flu ED visits pct",1.16
-2026-11-21,"davis","Flu ED visits pct",2.39
-2026-11-21,"salt-lake","Flu ED visits pct",3.67
+2026-11-21,"bear-river","Flu ED visits pct",1.88
+2026-11-21,"central","Flu ED visits pct",1.33
+2026-11-21,"davis","Flu ED visits pct",2.51
+2026-11-21,"salt-lake","Flu ED visits pct",3.61
 2026-11-21,"san-juan","Flu ED visits pct",0
-2026-11-21,"southeast","Flu ED visits pct",0.84
-2026-11-21,"southwest","Flu ED visits pct",2.59
-2026-11-21,"summit","Flu ED visits pct",0.56
-2026-11-21,"tooele","Flu ED visits pct",3.05
-2026-11-21,"tri-county","Flu ED visits pct",2.09
-2026-11-21,"utah-county","Flu ED visits pct",2.98
-2026-11-21,"wasatch","Flu ED visits pct",3.7
-2026-11-21,"weber-morgan","Flu ED visits pct",2.86
-2026-11-21,"utah","Flu ED visits pct",2.97
+2026-11-21,"southeast","Flu ED visits pct",1.47
+2026-11-21,"southwest","Flu ED visits pct",2.24
+2026-11-21,"summit","Flu ED visits pct",0.82
+2026-11-21,"tooele","Flu ED visits pct",4.5
+2026-11-21,"tri-county","Flu ED visits pct",2.93
+2026-11-21,"utah-county","Flu ED visits pct",3.22
+2026-11-21,"wasatch","Flu ED visits pct",2.72
+2026-11-21,"weber-morgan","Flu ED visits pct",2.38
+2026-11-21,"utah","Flu ED visits pct",2.99
 2026-11-21,"clt-area","Flu ED visits pct",5.24
 2026-11-21,"fay-area","Flu ED visits pct",5
 2026-11-21,"nenc","Flu ED visits pct",1.95
@@ -2882,3 +2882,17 @@
 2026-11-21,"los-angeles","Flu hosp admits",443
 2026-11-21,"rural-north","Flu hosp admits",15
 2026-11-21,"southern-california","Flu hosp admits",510
+2026-11-28,"bear-river","Flu ED visits pct",4.36
+2026-11-28,"central","Flu ED visits pct",3.33
+2026-11-28,"davis","Flu ED visits pct",2.98
+2026-11-28,"salt-lake","Flu ED visits pct",4.55
+2026-11-28,"san-juan","Flu ED visits pct",0
+2026-11-28,"southeast","Flu ED visits pct",0
+2026-11-28,"southwest","Flu ED visits pct",3.27
+2026-11-28,"summit","Flu ED visits pct",3.07
+2026-11-28,"tooele","Flu ED visits pct",5.46
+2026-11-28,"tri-county","Flu ED visits pct",2.68
+2026-11-28,"utah-county","Flu ED visits pct",4.42
+2026-11-28,"wasatch","Flu ED visits pct",4.65
+2026-11-28,"weber-morgan","Flu ED visits pct",3.03
+2026-11-28,"utah","Flu ED visits pct",3.97

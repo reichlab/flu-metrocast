@@ -1,0 +1,13 @@
+team_name: "Miutrix"
+team_abbr: "Miutrix"
+model_name: "MetroGBQR"
+model_abbr: "MetroGBQR"
+model_version: "0.1"
+model_contributors: [{"name": "Ruoyan Hu", "affiliation": "University of British Columbia", "email": "huruoyan20031116@outlook.com"}]
+license: "CC-BY-4.0"
+designated_model: true
+data_sources: "Flu MetroCast hub target data only (target-data/latest-data.csv at forecast time): NSSP percent of ED visits due to influenza by HSA and state, NC DPH regions, Utah DHHS regions and NYC DOHMH. Seasons from 2015-16 where available; March 2020 to July 2022 dropped."
+methods: "Gradient-boosted quantile regression (LightGBM, after the UMass Flusion GBQR) pooled over all locations, with the parent state's level and trend as features; quantiles turned into 100 trajectories per location with a Gaussian copula across horizons. Each location is forecast from its own newest week, so late series (NYC) use longer steps. Details: percent -> (x + 0.01)^0.25, centred and scaled per location; targets are the 1-5 week changes; 23 quantile models bagged over (location, season) groups; median over bags; trajectories use the model's quantile function on a regular probability grid at each horizon, ordered by AR(1)-correlated normal draws. In holiday rounds (reference dates Dec 13 to Jan 10) the quantiles are widened 1.6x around the median on the transformed scale, fitted on the 2024-25 and 2025-26 holiday rounds. If the model fails, a flat forecast with pooled empirical spread is used."
+ensemble_of_hub_models: false
+local_fit_jointly: true
+long_term_forecasts: false

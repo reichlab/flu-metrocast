@@ -30701,8 +30701,8 @@
 2026-10-17,"los-angeles","Flu hosp admits",177
 2026-10-17,"rural-north","Flu hosp admits",11
 2026-10-17,"southern-california","Flu hosp admits",259
-2026-10-24,"bay-area","Flu hosp admits",305
-2026-10-24,"california","Flu hosp admits",1220
+2026-10-24,"bay-area","Flu hosp admits",306
+2026-10-24,"california","Flu hosp admits",1221
 2026-10-24,"central-california","Flu hosp admits",94
 2026-10-24,"greater-sierra-sacramento","Flu hosp admits",112
 2026-10-24,"los-angeles","Flu hosp admits",304
@@ -30855,9 +30855,9 @@
 2026-10-31,"georgia","Flu ED visits pct",1.61
 2026-11-07,"georgia","Flu ED visits pct",2.03
 2026-11-07,"bay-area","Flu hosp admits",357
-2026-11-07,"california","Flu hosp admits",1454
+2026-11-07,"california","Flu hosp admits",1459
 2026-11-07,"central-california","Flu hosp admits",159
-2026-11-07,"greater-sierra-sacramento","Flu hosp admits",141
+2026-11-07,"greater-sierra-sacramento","Flu hosp admits",146
 2026-11-07,"los-angeles","Flu hosp admits",326
 2026-11-07,"rural-north","Flu hosp admits",28
 2026-11-07,"southern-california","Flu hosp admits",443
@@ -30965,9 +30965,9 @@
 2026-11-14,"weber-morgan","Flu ED visits pct",2.17
 2026-11-14,"utah","Flu ED visits pct",2.45
 2026-11-14,"bay-area","Flu hosp admits",466
-2026-11-14,"california","Flu hosp admits",1867
+2026-11-14,"california","Flu hosp admits",1872
 2026-11-14,"central-california","Flu hosp admits",217
-2026-11-14,"greater-sierra-sacramento","Flu hosp admits",180
+2026-11-14,"greater-sierra-sacramento","Flu hosp admits",185
 2026-11-14,"los-angeles","Flu hosp admits",449
 2026-11-14,"rural-north","Flu hosp admits",30
 2026-11-14,"southern-california","Flu hosp admits",525
@@ -31082,13 +31082,13 @@
 2026-11-28,"senc","Flu ED visits pct",2.37
 2026-11-28,"triad-area","Flu ED visits pct",5.06
 2026-11-28,"wnc","Flu ED visits pct",3.98
-2026-11-21,"bay-area","Flu hosp admits",428
-2026-11-21,"california","Flu hosp admits",1852
-2026-11-21,"central-california","Flu hosp admits",191
-2026-11-21,"greater-sierra-sacramento","Flu hosp admits",170
-2026-11-21,"los-angeles","Flu hosp admits",451
-2026-11-21,"rural-north","Flu hosp admits",15
-2026-11-21,"southern-california","Flu hosp admits",597
+2026-11-21,"bay-area","Flu hosp admits",431
+2026-11-21,"california","Flu hosp admits",1981
+2026-11-21,"central-california","Flu hosp admits",247
+2026-11-21,"greater-sierra-sacramento","Flu hosp admits",193
+2026-11-21,"los-angeles","Flu hosp admits",471
+2026-11-21,"rural-north","Flu hosp admits",28
+2026-11-21,"southern-california","Flu hosp admits",611
 2026-11-28,"bear-river","Flu ED visits pct",4.42
 2026-11-28,"central","Flu ED visits pct",3.35
 2026-11-28,"davis","Flu ED visits pct",2.93
@@ -31184,13 +31184,13 @@
 2026-11-28,"new-york","Flu ED visits pct",3.3
 2026-11-28,"virginia","Flu ED visits pct",4.78
 2026-11-28,"indiana","Flu ED visits pct",3.48
-2026-11-28,"bay-area","Flu hosp admits",376
-2026-11-28,"california","Flu hosp admits",1872
-2026-11-28,"central-california","Flu hosp admits",189
-2026-11-28,"greater-sierra-sacramento","Flu hosp admits",153
-2026-11-28,"los-angeles","Flu hosp admits",461
-2026-11-28,"rural-north","Flu hosp admits",15
-2026-11-28,"southern-california","Flu hosp admits",678
+2026-11-28,"bay-area","Flu hosp admits",382
+2026-11-28,"california","Flu hosp admits",2027
+2026-11-28,"central-california","Flu hosp admits",255
+2026-11-28,"greater-sierra-sacramento","Flu hosp admits",166
+2026-11-28,"los-angeles","Flu hosp admits",486
+2026-11-28,"rural-north","Flu hosp admits",25
+2026-11-28,"southern-california","Flu hosp admits",713
 2026-12-05,"clt-area","Flu ED visits pct",7.19
 2026-12-05,"fay-area","Flu ED visits pct",5.99
 2026-12-05,"nenc","Flu ED visits pct",2.91
@@ -31287,13 +31287,13 @@
 2026-12-05,"colorado","Flu ED visits pct",3.24
 2026-12-05,"oregon","Flu ED visits pct",3.19
 2026-12-05,"maine","Flu ED visits pct",2.7
-2026-12-05,"bay-area","Flu hosp admits",401
-2026-12-05,"california","Flu hosp admits",2031
-2026-12-05,"central-california","Flu hosp admits",201
-2026-12-05,"greater-sierra-sacramento","Flu hosp admits",120
-2026-12-05,"los-angeles","Flu hosp admits",518
-2026-12-05,"rural-north","Flu hosp admits",15
-2026-12-05,"southern-california","Flu hosp admits",776
+2026-12-05,"bay-area","Flu hosp admits",412
+2026-12-05,"california","Flu hosp admits",2305
+2026-12-05,"central-california","Flu hosp admits",277
+2026-12-05,"greater-sierra-sacramento","Flu hosp admits",131
+2026-12-05,"los-angeles","Flu hosp admits",559
+2026-12-05,"rural-north","Flu hosp admits",25
+2026-12-05,"southern-california","Flu hosp admits",901
 2026-12-12,"clt-area","Flu ED visits pct",6.59
 2026-12-12,"fay-area","Flu ED visits pct",6.61
 2026-12-12,"nenc","Flu ED visits pct",3.19
@@ -31390,3 +31390,10 @@
 2026-12-12,"maryland","Flu ED visits pct",3.17
 2026-12-12,"minnesota","Flu ED visits pct",2.22
 2026-12-12,"georgia","Flu ED visits pct",2.43
+2026-12-12,"bay-area","Flu hosp admits",333
+2026-12-12,"california","Flu hosp admits",2065
+2026-12-12,"central-california","Flu hosp admits",184
+2026-12-12,"greater-sierra-sacramento","Flu hosp admits",110
+2026-12-12,"los-angeles","Flu hosp admits",507
+2026-12-12,"rural-north","Flu hosp admits",14
+2026-12-12,"southern-california","Flu hosp admits",917

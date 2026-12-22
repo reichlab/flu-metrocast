@@ -1,0 +1,31 @@
+team_name: "epiENGAGE"
+team_abbr: "epiENGAGE"
+model_name: "Seasonal baseline of NSSP Flu ED visits pct"
+model_abbr: "baseline_seasonal"
+model_version: "1.0"
+model_contributors: [
+  {
+    "name": "Li Shandross",
+    "affiliation": "UMass Amherst",
+    "email": "lshandross@umass.edu"
+  },
+  {
+    "name": "Evan Ray",
+    "affiliation": "UMass Amherst",
+    "email": "elray@umass.edu"
+  },
+  {
+    "name": "Nick Reich",
+    "affiliation": "UMass Amherst",
+    "email": "nick@umass.edu"
+  }
+]
+license: "CC-BY-4.0"
+designated_model: true
+methods: "
+  An AR(2) model with Fourier regression terms to model seasonality. This model is run only once on season week 1 of the particular season (this year 2026-08-08) to serve as a season-long baseline."
+data_sources: "Weekly percent flu ED visits from NSSP."
+ensemble_of_hub_models: false
+long_term_forecasts: true
+repo_url: "https://github.com/reichlab/sarix"
+local_fit_jointly: false

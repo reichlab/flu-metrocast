@@ -1,7 +1,7 @@
 team_name: "epiENGAGE"
 team_abbr: "epiENGAGE"
 model_name: "Seasonal baseline of NSSP Flu ED visits pct"
-model_abbr: "baseline_seasonal"
+model_abbr: "baseline_long"
 model_version: "1.0"
 model_contributors: [
   {

@@ -2654,14 +2654,14 @@
 2026-11-07,"los-angeles","Flu hosp admits",326
 2026-11-07,"rural-north","Flu hosp admits",28
 2026-11-07,"southern-california","Flu hosp admits",443
-2026-11-14,"clt-area","Flu ED visits pct",4.06
+2026-11-14,"clt-area","Flu ED visits pct",4.07
 2026-11-14,"fay-area","Flu ED visits pct",4.14
 2026-11-14,"nenc","Flu ED visits pct",1.57
 2026-11-14,"north-carolina","Flu ED visits pct",2.86
 2026-11-14,"rtp-area","Flu ED visits pct",2.46
-2026-11-14,"senc","Flu ED visits pct",1.41
-2026-11-14,"triad-area","Flu ED visits pct",2.76
-2026-11-14,"wnc","Flu ED visits pct",1.14
+2026-11-14,"senc","Flu ED visits pct",1.42
+2026-11-14,"triad-area","Flu ED visits pct",2.75
+2026-11-14,"wnc","Flu ED visits pct",1.13
 2026-11-07,"nyc","Flu ED visits pct",2.14
 2026-11-14,"montgomery","Flu ED visits pct",1.68
 2026-11-14,"austin","Flu ED visits pct",3.79
@@ -2784,7 +2784,7 @@
 2026-11-21,"north-carolina","Flu ED visits pct",3.73
 2026-11-21,"rtp-area","Flu ED visits pct",3.56
 2026-11-21,"senc","Flu ED visits pct",1.58
-2026-11-21,"triad-area","Flu ED visits pct",3.43
+2026-11-21,"triad-area","Flu ED visits pct",3.44
 2026-11-21,"wnc","Flu ED visits pct",2.07
 2026-11-14,"nyc","Flu ED visits pct",2.24
 2026-11-21,"san-antonio","Flu ED visits pct",5.12
@@ -2869,12 +2869,12 @@
 2026-11-21,"indiana","Flu ED visits pct",2.18
 2026-11-28,"clt-area","Flu ED visits pct",7.02
 2026-11-28,"fay-area","Flu ED visits pct",6.14
-2026-11-28,"nenc","Flu ED visits pct",3.07
-2026-11-28,"north-carolina","Flu ED visits pct",5.15
-2026-11-28,"rtp-area","Flu ED visits pct",4.74
-2026-11-28,"senc","Flu ED visits pct",2.37
-2026-11-28,"triad-area","Flu ED visits pct",5.06
-2026-11-28,"wnc","Flu ED visits pct",3.98
+2026-11-28,"nenc","Flu ED visits pct",3.08
+2026-11-28,"north-carolina","Flu ED visits pct",5.17
+2026-11-28,"rtp-area","Flu ED visits pct",4.77
+2026-11-28,"senc","Flu ED visits pct",2.39
+2026-11-28,"triad-area","Flu ED visits pct",5.07
+2026-11-28,"wnc","Flu ED visits pct",4.04
 2026-11-21,"bay-area","Flu hosp admits",431
 2026-11-21,"california","Flu hosp admits",1981
 2026-11-21,"central-california","Flu hosp admits",247
@@ -2987,11 +2987,11 @@
 2026-12-05,"clt-area","Flu ED visits pct",7.19
 2026-12-05,"fay-area","Flu ED visits pct",5.99
 2026-12-05,"nenc","Flu ED visits pct",2.91
-2026-12-05,"north-carolina","Flu ED visits pct",4.94
-2026-12-05,"rtp-area","Flu ED visits pct",3.77
+2026-12-05,"north-carolina","Flu ED visits pct",4.96
+2026-12-05,"rtp-area","Flu ED visits pct",3.78
 2026-12-05,"senc","Flu ED visits pct",2.03
-2026-12-05,"triad-area","Flu ED visits pct",5.09
-2026-12-05,"wnc","Flu ED visits pct",3.44
+2026-12-05,"triad-area","Flu ED visits pct",5.19
+2026-12-05,"wnc","Flu ED visits pct",3.48
 2026-12-05,"bear-river","Flu ED visits pct",3.51
 2026-12-05,"central","Flu ED visits pct",4.14
 2026-12-05,"davis","Flu ED visits pct",3.28
@@ -3087,14 +3087,14 @@
 2026-12-05,"los-angeles","Flu hosp admits",559
 2026-12-05,"rural-north","Flu hosp admits",25
 2026-12-05,"southern-california","Flu hosp admits",901
-2026-12-12,"clt-area","Flu ED visits pct",6.59
-2026-12-12,"fay-area","Flu ED visits pct",6.61
-2026-12-12,"nenc","Flu ED visits pct",3.19
-2026-12-12,"north-carolina","Flu ED visits pct",4.93
-2026-12-12,"rtp-area","Flu ED visits pct",3.53
-2026-12-12,"senc","Flu ED visits pct",2.19
-2026-12-12,"triad-area","Flu ED visits pct",5.23
-2026-12-12,"wnc","Flu ED visits pct",3.7
+2026-12-12,"clt-area","Flu ED visits pct",6.72
+2026-12-12,"fay-area","Flu ED visits pct",6.63
+2026-12-12,"nenc","Flu ED visits pct",3.26
+2026-12-12,"north-carolina","Flu ED visits pct",5.06
+2026-12-12,"rtp-area","Flu ED visits pct",3.56
+2026-12-12,"senc","Flu ED visits pct",2.25
+2026-12-12,"triad-area","Flu ED visits pct",5.48
+2026-12-12,"wnc","Flu ED visits pct",4.1
 2026-12-12,"bear-river","Flu ED visits pct",2.57
 2026-12-12,"central","Flu ED visits pct",8.2
 2026-12-12,"davis","Flu ED visits pct",3.51
@@ -3190,3 +3190,11 @@
 2026-12-12,"los-angeles","Flu hosp admits",507
 2026-12-12,"rural-north","Flu hosp admits",14
 2026-12-12,"southern-california","Flu hosp admits",917
+2026-12-19,"clt-area","Flu ED visits pct",7.15
+2026-12-19,"fay-area","Flu ED visits pct",7.06
+2026-12-19,"nenc","Flu ED visits pct",3.4
+2026-12-19,"north-carolina","Flu ED visits pct",5.37
+2026-12-19,"rtp-area","Flu ED visits pct",3.6
+2026-12-19,"senc","Flu ED visits pct",2.61
+2026-12-19,"triad-area","Flu ED visits pct",5.65
+2026-12-19,"wnc","Flu ED visits pct",4.92

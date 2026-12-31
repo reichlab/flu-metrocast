@@ -1,0 +1,8 @@
+MetroCast weekly forecast package — 2026-12-26
+
+Forecast: 2026-12-26-VTSanghani-PRIME.parquet
+Target: Flu ED visits pct
+Coverage: 103 locations, four forecast weeks, 100 samples per task
+Validation: passed 536 checks
+
+The forecast file is also published at model-output/VTSanghani-PRIME/2026-12-26-VTSanghani-PRIME.parquet. No model metadata was changed.

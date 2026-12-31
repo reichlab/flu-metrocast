@@ -1,0 +1,2165 @@
+{
+  "passed": true,
+  "checks_passed": 536,
+  "rows": 41200,
+  "locations": 103,
+  "target_dates": [
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16"
+  ],
+  "sha256": "332f0bbeb9613eba81af5b40cba2e48ada441c417b55670fc03f65887571161a",
+  "max_sample_pct": 100.0,
+  "samples_at_100_pct": 1,
+  "official_hubValidations_run": false,
+  "metadata_changed": false,
+  "trend_reversals": 28,
+  "large_steps": 1,
+  "checks": [
+    {
+      "check": "exact seven columns",
+      "passed": true
+    },
+    {
+      "check": "Parquet magic",
+      "passed": true
+    },
+    {
+      "check": "reference_date date32",
+      "passed": true
+    },
+    {
+      "check": "target_end_date date32",
+      "passed": true
+    },
+    {
+      "check": "no null values",
+      "passed": true
+    },
+    {
+      "check": "finite bounded percentages",
+      "passed": true
+    },
+    {
+      "check": "double values",
+      "passed": true
+    },
+    {
+      "check": "sample output only",
+      "passed": true
+    },
+    {
+      "check": "current target",
+      "passed": true
+    },
+    {
+      "check": "reference date",
+      "passed": true
+    },
+    {
+      "check": "reference date allowed by hub round",
+      "passed": true
+    },
+    {
+      "check": "target dates allowed by hub round",
+      "passed": true
+    },
+    {
+      "check": "all configured ED locations",
+      "passed": true
+    },
+    {
+      "check": "100 samples x four weeks x all ED locations",
+      "passed": true
+    },
+    {
+      "check": "no duplicate rows",
+      "passed": true
+    },
+    {
+      "check": "amarillo four target dates",
+      "passed": true
+    },
+    {
+      "check": "amarillo sample ids",
+      "passed": true
+    },
+    {
+      "check": "amarillo samples per date",
+      "passed": true
+    },
+    {
+      "check": "amarillo complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "amarillo sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "athens four target dates",
+      "passed": true
+    },
+    {
+      "check": "athens sample ids",
+      "passed": true
+    },
+    {
+      "check": "athens samples per date",
+      "passed": true
+    },
+    {
+      "check": "athens complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "athens sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "austin four target dates",
+      "passed": true
+    },
+    {
+      "check": "austin sample ids",
+      "passed": true
+    },
+    {
+      "check": "austin samples per date",
+      "passed": true
+    },
+    {
+      "check": "austin complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "austin sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "baltimore four target dates",
+      "passed": true
+    },
+    {
+      "check": "baltimore sample ids",
+      "passed": true
+    },
+    {
+      "check": "baltimore samples per date",
+      "passed": true
+    },
+    {
+      "check": "baltimore complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "baltimore sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "bangor four target dates",
+      "passed": true
+    },
+    {
+      "check": "bangor sample ids",
+      "passed": true
+    },
+    {
+      "check": "bangor samples per date",
+      "passed": true
+    },
+    {
+      "check": "bangor complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "bangor sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "bear-river four target dates",
+      "passed": true
+    },
+    {
+      "check": "bear-river sample ids",
+      "passed": true
+    },
+    {
+      "check": "bear-river samples per date",
+      "passed": true
+    },
+    {
+      "check": "bear-river complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "bear-river sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "beaumont four target dates",
+      "passed": true
+    },
+    {
+      "check": "beaumont sample ids",
+      "passed": true
+    },
+    {
+      "check": "beaumont samples per date",
+      "passed": true
+    },
+    {
+      "check": "beaumont complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "beaumont sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "boston four target dates",
+      "passed": true
+    },
+    {
+      "check": "boston sample ids",
+      "passed": true
+    },
+    {
+      "check": "boston samples per date",
+      "passed": true
+    },
+    {
+      "check": "boston complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "boston sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "boulder four target dates",
+      "passed": true
+    },
+    {
+      "check": "boulder sample ids",
+      "passed": true
+    },
+    {
+      "check": "boulder samples per date",
+      "passed": true
+    },
+    {
+      "check": "boulder complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "boulder sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "brownsville four target dates",
+      "passed": true
+    },
+    {
+      "check": "brownsville sample ids",
+      "passed": true
+    },
+    {
+      "check": "brownsville samples per date",
+      "passed": true
+    },
+    {
+      "check": "brownsville complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "brownsville sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "bryan four target dates",
+      "passed": true
+    },
+    {
+      "check": "bryan sample ids",
+      "passed": true
+    },
+    {
+      "check": "bryan samples per date",
+      "passed": true
+    },
+    {
+      "check": "bryan complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "bryan sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "central four target dates",
+      "passed": true
+    },
+    {
+      "check": "central sample ids",
+      "passed": true
+    },
+    {
+      "check": "central samples per date",
+      "passed": true
+    },
+    {
+      "check": "central complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "central sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "charleston four target dates",
+      "passed": true
+    },
+    {
+      "check": "charleston sample ids",
+      "passed": true
+    },
+    {
+      "check": "charleston samples per date",
+      "passed": true
+    },
+    {
+      "check": "charleston complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "charleston sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "cherokee four target dates",
+      "passed": true
+    },
+    {
+      "check": "cherokee sample ids",
+      "passed": true
+    },
+    {
+      "check": "cherokee samples per date",
+      "passed": true
+    },
+    {
+      "check": "cherokee complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "cherokee sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "clt-area four target dates",
+      "passed": true
+    },
+    {
+      "check": "clt-area sample ids",
+      "passed": true
+    },
+    {
+      "check": "clt-area samples per date",
+      "passed": true
+    },
+    {
+      "check": "clt-area complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "clt-area sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "colorado four target dates",
+      "passed": true
+    },
+    {
+      "check": "colorado sample ids",
+      "passed": true
+    },
+    {
+      "check": "colorado samples per date",
+      "passed": true
+    },
+    {
+      "check": "colorado complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "colorado sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "colorado-springs four target dates",
+      "passed": true
+    },
+    {
+      "check": "colorado-springs sample ids",
+      "passed": true
+    },
+    {
+      "check": "colorado-springs samples per date",
+      "passed": true
+    },
+    {
+      "check": "colorado-springs complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "colorado-springs sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "columbia four target dates",
+      "passed": true
+    },
+    {
+      "check": "columbia sample ids",
+      "passed": true
+    },
+    {
+      "check": "columbia samples per date",
+      "passed": true
+    },
+    {
+      "check": "columbia complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "columbia sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "columbus four target dates",
+      "passed": true
+    },
+    {
+      "check": "columbus sample ids",
+      "passed": true
+    },
+    {
+      "check": "columbus samples per date",
+      "passed": true
+    },
+    {
+      "check": "columbus complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "columbus sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "corpus-christi four target dates",
+      "passed": true
+    },
+    {
+      "check": "corpus-christi sample ids",
+      "passed": true
+    },
+    {
+      "check": "corpus-christi samples per date",
+      "passed": true
+    },
+    {
+      "check": "corpus-christi complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "corpus-christi sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "dallas four target dates",
+      "passed": true
+    },
+    {
+      "check": "dallas sample ids",
+      "passed": true
+    },
+    {
+      "check": "dallas samples per date",
+      "passed": true
+    },
+    {
+      "check": "dallas complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "dallas sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "davis four target dates",
+      "passed": true
+    },
+    {
+      "check": "davis sample ids",
+      "passed": true
+    },
+    {
+      "check": "davis samples per date",
+      "passed": true
+    },
+    {
+      "check": "davis complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "davis sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "denton four target dates",
+      "passed": true
+    },
+    {
+      "check": "denton sample ids",
+      "passed": true
+    },
+    {
+      "check": "denton samples per date",
+      "passed": true
+    },
+    {
+      "check": "denton complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "denton sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "denver four target dates",
+      "passed": true
+    },
+    {
+      "check": "denver sample ids",
+      "passed": true
+    },
+    {
+      "check": "denver samples per date",
+      "passed": true
+    },
+    {
+      "check": "denver complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "denver sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "deschutes four target dates",
+      "passed": true
+    },
+    {
+      "check": "deschutes sample ids",
+      "passed": true
+    },
+    {
+      "check": "deschutes samples per date",
+      "passed": true
+    },
+    {
+      "check": "deschutes complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "deschutes sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "duluth four target dates",
+      "passed": true
+    },
+    {
+      "check": "duluth sample ids",
+      "passed": true
+    },
+    {
+      "check": "duluth samples per date",
+      "passed": true
+    },
+    {
+      "check": "duluth complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "duluth sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "el-paso four target dates",
+      "passed": true
+    },
+    {
+      "check": "el-paso sample ids",
+      "passed": true
+    },
+    {
+      "check": "el-paso samples per date",
+      "passed": true
+    },
+    {
+      "check": "el-paso complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "el-paso sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "eugene four target dates",
+      "passed": true
+    },
+    {
+      "check": "eugene sample ids",
+      "passed": true
+    },
+    {
+      "check": "eugene samples per date",
+      "passed": true
+    },
+    {
+      "check": "eugene complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "eugene sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "fay-area four target dates",
+      "passed": true
+    },
+    {
+      "check": "fay-area sample ids",
+      "passed": true
+    },
+    {
+      "check": "fay-area samples per date",
+      "passed": true
+    },
+    {
+      "check": "fay-area complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "fay-area sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "florence four target dates",
+      "passed": true
+    },
+    {
+      "check": "florence sample ids",
+      "passed": true
+    },
+    {
+      "check": "florence samples per date",
+      "passed": true
+    },
+    {
+      "check": "florence complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "florence sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "floyd four target dates",
+      "passed": true
+    },
+    {
+      "check": "floyd sample ids",
+      "passed": true
+    },
+    {
+      "check": "floyd samples per date",
+      "passed": true
+    },
+    {
+      "check": "floyd complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "floyd sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "fort-worth four target dates",
+      "passed": true
+    },
+    {
+      "check": "fort-worth sample ids",
+      "passed": true
+    },
+    {
+      "check": "fort-worth samples per date",
+      "passed": true
+    },
+    {
+      "check": "fort-worth complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "fort-worth sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "frederick four target dates",
+      "passed": true
+    },
+    {
+      "check": "frederick sample ids",
+      "passed": true
+    },
+    {
+      "check": "frederick samples per date",
+      "passed": true
+    },
+    {
+      "check": "frederick complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "frederick sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "galveston four target dates",
+      "passed": true
+    },
+    {
+      "check": "galveston sample ids",
+      "passed": true
+    },
+    {
+      "check": "galveston samples per date",
+      "passed": true
+    },
+    {
+      "check": "galveston complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "galveston sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "georgia four target dates",
+      "passed": true
+    },
+    {
+      "check": "georgia sample ids",
+      "passed": true
+    },
+    {
+      "check": "georgia samples per date",
+      "passed": true
+    },
+    {
+      "check": "georgia complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "georgia sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "greenville four target dates",
+      "passed": true
+    },
+    {
+      "check": "greenville sample ids",
+      "passed": true
+    },
+    {
+      "check": "greenville samples per date",
+      "passed": true
+    },
+    {
+      "check": "greenville complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "greenville sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "hall four target dates",
+      "passed": true
+    },
+    {
+      "check": "hall sample ids",
+      "passed": true
+    },
+    {
+      "check": "hall samples per date",
+      "passed": true
+    },
+    {
+      "check": "hall complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "hall sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "harford four target dates",
+      "passed": true
+    },
+    {
+      "check": "harford sample ids",
+      "passed": true
+    },
+    {
+      "check": "harford samples per date",
+      "passed": true
+    },
+    {
+      "check": "harford complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "harford sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "henry four target dates",
+      "passed": true
+    },
+    {
+      "check": "henry sample ids",
+      "passed": true
+    },
+    {
+      "check": "henry samples per date",
+      "passed": true
+    },
+    {
+      "check": "henry complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "henry sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "horry four target dates",
+      "passed": true
+    },
+    {
+      "check": "horry sample ids",
+      "passed": true
+    },
+    {
+      "check": "horry samples per date",
+      "passed": true
+    },
+    {
+      "check": "horry complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "horry sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "houston four target dates",
+      "passed": true
+    },
+    {
+      "check": "houston sample ids",
+      "passed": true
+    },
+    {
+      "check": "houston samples per date",
+      "passed": true
+    },
+    {
+      "check": "houston complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "houston sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "indiana four target dates",
+      "passed": true
+    },
+    {
+      "check": "indiana sample ids",
+      "passed": true
+    },
+    {
+      "check": "indiana samples per date",
+      "passed": true
+    },
+    {
+      "check": "indiana complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "indiana sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "indianapolis four target dates",
+      "passed": true
+    },
+    {
+      "check": "indianapolis sample ids",
+      "passed": true
+    },
+    {
+      "check": "indianapolis samples per date",
+      "passed": true
+    },
+    {
+      "check": "indianapolis complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "indianapolis sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "killeen four target dates",
+      "passed": true
+    },
+    {
+      "check": "killeen sample ids",
+      "passed": true
+    },
+    {
+      "check": "killeen samples per date",
+      "passed": true
+    },
+    {
+      "check": "killeen complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "killeen sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "la-grange four target dates",
+      "passed": true
+    },
+    {
+      "check": "la-grange sample ids",
+      "passed": true
+    },
+    {
+      "check": "la-grange samples per date",
+      "passed": true
+    },
+    {
+      "check": "la-grange complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "la-grange sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "lake-jackson four target dates",
+      "passed": true
+    },
+    {
+      "check": "lake-jackson sample ids",
+      "passed": true
+    },
+    {
+      "check": "lake-jackson samples per date",
+      "passed": true
+    },
+    {
+      "check": "lake-jackson complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "lake-jackson sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "laredo four target dates",
+      "passed": true
+    },
+    {
+      "check": "laredo sample ids",
+      "passed": true
+    },
+    {
+      "check": "laredo samples per date",
+      "passed": true
+    },
+    {
+      "check": "laredo complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "laredo sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "larimer four target dates",
+      "passed": true
+    },
+    {
+      "check": "larimer sample ids",
+      "passed": true
+    },
+    {
+      "check": "larimer samples per date",
+      "passed": true
+    },
+    {
+      "check": "larimer complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "larimer sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "lubbock four target dates",
+      "passed": true
+    },
+    {
+      "check": "lubbock sample ids",
+      "passed": true
+    },
+    {
+      "check": "lubbock samples per date",
+      "passed": true
+    },
+    {
+      "check": "lubbock complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "lubbock sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "lynn four target dates",
+      "passed": true
+    },
+    {
+      "check": "lynn sample ids",
+      "passed": true
+    },
+    {
+      "check": "lynn samples per date",
+      "passed": true
+    },
+    {
+      "check": "lynn complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "lynn sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "macon four target dates",
+      "passed": true
+    },
+    {
+      "check": "macon sample ids",
+      "passed": true
+    },
+    {
+      "check": "macon samples per date",
+      "passed": true
+    },
+    {
+      "check": "macon complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "macon sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "maine four target dates",
+      "passed": true
+    },
+    {
+      "check": "maine sample ids",
+      "passed": true
+    },
+    {
+      "check": "maine samples per date",
+      "passed": true
+    },
+    {
+      "check": "maine complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "maine sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "marietta four target dates",
+      "passed": true
+    },
+    {
+      "check": "marietta sample ids",
+      "passed": true
+    },
+    {
+      "check": "marietta samples per date",
+      "passed": true
+    },
+    {
+      "check": "marietta complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "marietta sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "maryland four target dates",
+      "passed": true
+    },
+    {
+      "check": "maryland sample ids",
+      "passed": true
+    },
+    {
+      "check": "maryland samples per date",
+      "passed": true
+    },
+    {
+      "check": "maryland complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "maryland sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "massachusetts four target dates",
+      "passed": true
+    },
+    {
+      "check": "massachusetts sample ids",
+      "passed": true
+    },
+    {
+      "check": "massachusetts samples per date",
+      "passed": true
+    },
+    {
+      "check": "massachusetts complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "massachusetts sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "mcallen four target dates",
+      "passed": true
+    },
+    {
+      "check": "mcallen sample ids",
+      "passed": true
+    },
+    {
+      "check": "mcallen samples per date",
+      "passed": true
+    },
+    {
+      "check": "mcallen complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "mcallen sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "medford four target dates",
+      "passed": true
+    },
+    {
+      "check": "medford sample ids",
+      "passed": true
+    },
+    {
+      "check": "medford samples per date",
+      "passed": true
+    },
+    {
+      "check": "medford complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "medford sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "mesa four target dates",
+      "passed": true
+    },
+    {
+      "check": "mesa sample ids",
+      "passed": true
+    },
+    {
+      "check": "mesa samples per date",
+      "passed": true
+    },
+    {
+      "check": "mesa complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "mesa sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "minneapolis four target dates",
+      "passed": true
+    },
+    {
+      "check": "minneapolis sample ids",
+      "passed": true
+    },
+    {
+      "check": "minneapolis samples per date",
+      "passed": true
+    },
+    {
+      "check": "minneapolis complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "minneapolis sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "minnesota four target dates",
+      "passed": true
+    },
+    {
+      "check": "minnesota sample ids",
+      "passed": true
+    },
+    {
+      "check": "minnesota samples per date",
+      "passed": true
+    },
+    {
+      "check": "minnesota complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "minnesota sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "montgomery four target dates",
+      "passed": true
+    },
+    {
+      "check": "montgomery sample ids",
+      "passed": true
+    },
+    {
+      "check": "montgomery samples per date",
+      "passed": true
+    },
+    {
+      "check": "montgomery complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "montgomery sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "nenc four target dates",
+      "passed": true
+    },
+    {
+      "check": "nenc sample ids",
+      "passed": true
+    },
+    {
+      "check": "nenc samples per date",
+      "passed": true
+    },
+    {
+      "check": "nenc complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "nenc sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "new-bedford four target dates",
+      "passed": true
+    },
+    {
+      "check": "new-bedford sample ids",
+      "passed": true
+    },
+    {
+      "check": "new-bedford samples per date",
+      "passed": true
+    },
+    {
+      "check": "new-bedford complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "new-bedford sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "new-york four target dates",
+      "passed": true
+    },
+    {
+      "check": "new-york sample ids",
+      "passed": true
+    },
+    {
+      "check": "new-york samples per date",
+      "passed": true
+    },
+    {
+      "check": "new-york complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "new-york sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "north-carolina four target dates",
+      "passed": true
+    },
+    {
+      "check": "north-carolina sample ids",
+      "passed": true
+    },
+    {
+      "check": "north-carolina samples per date",
+      "passed": true
+    },
+    {
+      "check": "north-carolina complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "north-carolina sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "nyc four target dates",
+      "passed": true
+    },
+    {
+      "check": "nyc sample ids",
+      "passed": true
+    },
+    {
+      "check": "nyc samples per date",
+      "passed": true
+    },
+    {
+      "check": "nyc complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "nyc sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "oregon four target dates",
+      "passed": true
+    },
+    {
+      "check": "oregon sample ids",
+      "passed": true
+    },
+    {
+      "check": "oregon samples per date",
+      "passed": true
+    },
+    {
+      "check": "oregon complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "oregon sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "pittsfield four target dates",
+      "passed": true
+    },
+    {
+      "check": "pittsfield sample ids",
+      "passed": true
+    },
+    {
+      "check": "pittsfield samples per date",
+      "passed": true
+    },
+    {
+      "check": "pittsfield complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "pittsfield sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "portland four target dates",
+      "passed": true
+    },
+    {
+      "check": "portland sample ids",
+      "passed": true
+    },
+    {
+      "check": "portland samples per date",
+      "passed": true
+    },
+    {
+      "check": "portland complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "portland sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "portland-or four target dates",
+      "passed": true
+    },
+    {
+      "check": "portland-or sample ids",
+      "passed": true
+    },
+    {
+      "check": "portland-or samples per date",
+      "passed": true
+    },
+    {
+      "check": "portland-or complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "portland-or sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "roanoke four target dates",
+      "passed": true
+    },
+    {
+      "check": "roanoke sample ids",
+      "passed": true
+    },
+    {
+      "check": "roanoke samples per date",
+      "passed": true
+    },
+    {
+      "check": "roanoke complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "roanoke sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "rochester four target dates",
+      "passed": true
+    },
+    {
+      "check": "rochester sample ids",
+      "passed": true
+    },
+    {
+      "check": "rochester samples per date",
+      "passed": true
+    },
+    {
+      "check": "rochester complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "rochester sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "rock-hill four target dates",
+      "passed": true
+    },
+    {
+      "check": "rock-hill sample ids",
+      "passed": true
+    },
+    {
+      "check": "rock-hill samples per date",
+      "passed": true
+    },
+    {
+      "check": "rock-hill complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "rock-hill sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "rtp-area four target dates",
+      "passed": true
+    },
+    {
+      "check": "rtp-area sample ids",
+      "passed": true
+    },
+    {
+      "check": "rtp-area samples per date",
+      "passed": true
+    },
+    {
+      "check": "rtp-area complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "rtp-area sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "salem four target dates",
+      "passed": true
+    },
+    {
+      "check": "salem sample ids",
+      "passed": true
+    },
+    {
+      "check": "salem samples per date",
+      "passed": true
+    },
+    {
+      "check": "salem complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "salem sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "salt-lake four target dates",
+      "passed": true
+    },
+    {
+      "check": "salt-lake sample ids",
+      "passed": true
+    },
+    {
+      "check": "salt-lake samples per date",
+      "passed": true
+    },
+    {
+      "check": "salt-lake complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "salt-lake sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "san-antonio four target dates",
+      "passed": true
+    },
+    {
+      "check": "san-antonio sample ids",
+      "passed": true
+    },
+    {
+      "check": "san-antonio samples per date",
+      "passed": true
+    },
+    {
+      "check": "san-antonio complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "san-antonio sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "san-juan four target dates",
+      "passed": true
+    },
+    {
+      "check": "san-juan sample ids",
+      "passed": true
+    },
+    {
+      "check": "san-juan samples per date",
+      "passed": true
+    },
+    {
+      "check": "san-juan complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "san-juan sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "san-marcos four target dates",
+      "passed": true
+    },
+    {
+      "check": "san-marcos sample ids",
+      "passed": true
+    },
+    {
+      "check": "san-marcos samples per date",
+      "passed": true
+    },
+    {
+      "check": "san-marcos complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "san-marcos sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "savannah four target dates",
+      "passed": true
+    },
+    {
+      "check": "savannah sample ids",
+      "passed": true
+    },
+    {
+      "check": "savannah samples per date",
+      "passed": true
+    },
+    {
+      "check": "savannah complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "savannah sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "senc four target dates",
+      "passed": true
+    },
+    {
+      "check": "senc sample ids",
+      "passed": true
+    },
+    {
+      "check": "senc samples per date",
+      "passed": true
+    },
+    {
+      "check": "senc complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "senc sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "south-augusta four target dates",
+      "passed": true
+    },
+    {
+      "check": "south-augusta sample ids",
+      "passed": true
+    },
+    {
+      "check": "south-augusta samples per date",
+      "passed": true
+    },
+    {
+      "check": "south-augusta complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "south-augusta sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "south-carolina four target dates",
+      "passed": true
+    },
+    {
+      "check": "south-carolina sample ids",
+      "passed": true
+    },
+    {
+      "check": "south-carolina samples per date",
+      "passed": true
+    },
+    {
+      "check": "south-carolina complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "south-carolina sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "southeast four target dates",
+      "passed": true
+    },
+    {
+      "check": "southeast sample ids",
+      "passed": true
+    },
+    {
+      "check": "southeast samples per date",
+      "passed": true
+    },
+    {
+      "check": "southeast complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "southeast sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "southwest four target dates",
+      "passed": true
+    },
+    {
+      "check": "southwest sample ids",
+      "passed": true
+    },
+    {
+      "check": "southwest samples per date",
+      "passed": true
+    },
+    {
+      "check": "southwest complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "southwest sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "springfield four target dates",
+      "passed": true
+    },
+    {
+      "check": "springfield sample ids",
+      "passed": true
+    },
+    {
+      "check": "springfield samples per date",
+      "passed": true
+    },
+    {
+      "check": "springfield complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "springfield sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "st-cloud four target dates",
+      "passed": true
+    },
+    {
+      "check": "st-cloud sample ids",
+      "passed": true
+    },
+    {
+      "check": "st-cloud samples per date",
+      "passed": true
+    },
+    {
+      "check": "st-cloud complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "st-cloud sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "st-paul four target dates",
+      "passed": true
+    },
+    {
+      "check": "st-paul sample ids",
+      "passed": true
+    },
+    {
+      "check": "st-paul samples per date",
+      "passed": true
+    },
+    {
+      "check": "st-paul complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "st-paul sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "summit four target dates",
+      "passed": true
+    },
+    {
+      "check": "summit sample ids",
+      "passed": true
+    },
+    {
+      "check": "summit samples per date",
+      "passed": true
+    },
+    {
+      "check": "summit complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "summit sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "texas four target dates",
+      "passed": true
+    },
+    {
+      "check": "texas sample ids",
+      "passed": true
+    },
+    {
+      "check": "texas samples per date",
+      "passed": true
+    },
+    {
+      "check": "texas complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "texas sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "tooele four target dates",
+      "passed": true
+    },
+    {
+      "check": "tooele sample ids",
+      "passed": true
+    },
+    {
+      "check": "tooele samples per date",
+      "passed": true
+    },
+    {
+      "check": "tooele complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "tooele sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "tri-county four target dates",
+      "passed": true
+    },
+    {
+      "check": "tri-county sample ids",
+      "passed": true
+    },
+    {
+      "check": "tri-county samples per date",
+      "passed": true
+    },
+    {
+      "check": "tri-county complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "tri-county sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "triad-area four target dates",
+      "passed": true
+    },
+    {
+      "check": "triad-area sample ids",
+      "passed": true
+    },
+    {
+      "check": "triad-area samples per date",
+      "passed": true
+    },
+    {
+      "check": "triad-area complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "triad-area sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "tyler four target dates",
+      "passed": true
+    },
+    {
+      "check": "tyler sample ids",
+      "passed": true
+    },
+    {
+      "check": "tyler samples per date",
+      "passed": true
+    },
+    {
+      "check": "tyler complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "tyler sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "utah four target dates",
+      "passed": true
+    },
+    {
+      "check": "utah sample ids",
+      "passed": true
+    },
+    {
+      "check": "utah samples per date",
+      "passed": true
+    },
+    {
+      "check": "utah complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "utah sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "utah-county four target dates",
+      "passed": true
+    },
+    {
+      "check": "utah-county sample ids",
+      "passed": true
+    },
+    {
+      "check": "utah-county samples per date",
+      "passed": true
+    },
+    {
+      "check": "utah-county complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "utah-county sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "virginia four target dates",
+      "passed": true
+    },
+    {
+      "check": "virginia sample ids",
+      "passed": true
+    },
+    {
+      "check": "virginia samples per date",
+      "passed": true
+    },
+    {
+      "check": "virginia complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "virginia sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "waco four target dates",
+      "passed": true
+    },
+    {
+      "check": "waco sample ids",
+      "passed": true
+    },
+    {
+      "check": "waco samples per date",
+      "passed": true
+    },
+    {
+      "check": "waco complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "waco sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "wasatch four target dates",
+      "passed": true
+    },
+    {
+      "check": "wasatch sample ids",
+      "passed": true
+    },
+    {
+      "check": "wasatch samples per date",
+      "passed": true
+    },
+    {
+      "check": "wasatch complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "wasatch sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "weber-morgan four target dates",
+      "passed": true
+    },
+    {
+      "check": "weber-morgan sample ids",
+      "passed": true
+    },
+    {
+      "check": "weber-morgan samples per date",
+      "passed": true
+    },
+    {
+      "check": "weber-morgan complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "weber-morgan sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "weld four target dates",
+      "passed": true
+    },
+    {
+      "check": "weld sample ids",
+      "passed": true
+    },
+    {
+      "check": "weld samples per date",
+      "passed": true
+    },
+    {
+      "check": "weld complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "weld sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "wnc four target dates",
+      "passed": true
+    },
+    {
+      "check": "wnc sample ids",
+      "passed": true
+    },
+    {
+      "check": "wnc samples per date",
+      "passed": true
+    },
+    {
+      "check": "wnc complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "wnc sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "worcester four target dates",
+      "passed": true
+    },
+    {
+      "check": "worcester sample ids",
+      "passed": true
+    },
+    {
+      "check": "worcester samples per date",
+      "passed": true
+    },
+    {
+      "check": "worcester complete trajectories",
+      "passed": true
+    },
+    {
+      "check": "worcester sample id string lengths",
+      "passed": true
+    },
+    {
+      "check": "frozen target-data/latest-data.csv",
+      "passed": true
+    },
+    {
+      "check": "source unchanged target-data/latest-data.csv",
+      "passed": true
+    },
+    {
+      "check": "frozen target-data/time-series.csv",
+      "passed": true
+    },
+    {
+      "check": "source unchanged target-data/time-series.csv",
+      "passed": true
+    },
+    {
+      "check": "External target commits precede cutoff",
+      "passed": true
+    },
+    {
+      "check": "Vintage archive respects cutoff date",
+      "passed": true
+    }
+  ]
+}

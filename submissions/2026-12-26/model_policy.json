@@ -1,0 +1,14 @@
+{
+  "model": "ridge",
+  "interval_scale": 1.25,
+  "selection_end": "2025-08-30",
+  "selection_mode": "revised_data_rolling_origins",
+  "selection_origins": 24,
+  "seed": 20261226,
+  "uncertainty_space": "log_robust_gaussian",
+  "uncertainty_revision": 4,
+  "volatility_shrink": 0.0,
+  "max_lead": 7,
+  "fixed_policy_source": "/Users/yiqisu/Documents/Projects/Forecasting/00 Challenges/FluSight/2026-2027/MetroCast/flu-metrocast/submissions/2026-12-19/model_policy.json",
+  "calibration_note": "Bias, MAD and copula refreshed from the same earlier selection origins; settings fixed at last accepted policy."
+}

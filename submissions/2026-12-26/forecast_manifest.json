@@ -1,0 +1,37 @@
+{
+  "reference_date": "2026-12-26",
+  "data_as_of": "2026-12-23",
+  "filename": "2026-12-26-VTSanghani-PRIME.parquet",
+  "sha256": "332f0bbeb9613eba81af5b40cba2e48ada441c417b55670fc03f65887571161a",
+  "rows": 41200,
+  "locations": 103,
+  "samples_per_task": 100,
+  "target": "Flu ED visits pct",
+  "policy": {
+    "model": "ridge",
+    "interval_scale": 1.25,
+    "selection_end": "2025-08-30",
+    "selection_mode": "revised_data_rolling_origins",
+    "selection_origins": 24,
+    "seed": 20261226,
+    "uncertainty_space": "log_robust_gaussian",
+    "uncertainty_revision": 4,
+    "volatility_shrink": 0.0,
+    "max_lead": 7,
+    "fixed_policy_source": "/Users/yiqisu/Documents/Projects/Forecasting/00 Challenges/FluSight/2026-2027/MetroCast/flu-metrocast/submissions/2026-12-19/model_policy.json",
+    "calibration_note": "Bias, MAD and copula refreshed from the same earlier selection origins; settings fixed at last accepted policy."
+  },
+  "hospital_admissions": "omitted: ED-only established model; newly available California admission series have not been validated for this method",
+  "metadata_changed": false,
+  "remote_submission": false,
+  "information_cutoff": "2026-12-23T18:04:23Z",
+  "limitations": [
+    "Selection uses revised historical data, not fully archived real-time inputs.",
+    "Historical holdout uses archived in-season vintages merged with revised pre-July-2025 history.",
+    "New locations and NYC flu definition have limited real-time validation coverage.",
+    "Samples are generated separately for each location; IDs imply dependence across dates within a location only, despite pooled model fitting.",
+    "Official R hubValidations and GitHub CI have not run."
+  ],
+  "output_format": "parquet",
+  "csv_preview_file": "2026-12-26-VTSanghani-PRIME.csv"
+}
